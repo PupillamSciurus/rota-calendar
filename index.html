@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Rota Calendar Generator</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+    <h1>Rota Calendar Generator</h1>
+
+    <p>
+      Generate a downloadable <strong>.ics calendar</strong> for a 16-week rotating
+      day/night shift pattern. The calendar repeats indefinitely and works in all
+      major calendar apps.
+    </p>
+
+    <ol>
+      <li>Select the <strong>Sunday</strong> that starts <strong>Week 1</strong> of the rota.</li>
+      <li>Week 1 of the pattern is assumed to be the <strong>first Wed Thu Fri Day Shift</strong></li>
+      <li>Click <strong>Download Rota Calendar</strong>.</li>
+      <li>Import the file into your calendar application.</li>
+    </ol>
+
+    <label for="startDate">
+      Start date (must be a Sunday):
+    </label>
+
+    <input type="date" id="startDate">
+
+    <button onclick="generateICS()">
+      Download Rota Calendar
+    </button>
+
+    <h2>16-Week Rota Preview</h2>
+
+    <div id="preview" class="preview">
+      <p class="muted">Select a valid Sunday start date to see the preview.</p>
+    </div>
+
+    <div class="note">
+      <strong>Notes</strong>
+      <ul>
+        <li>Timezone is fixed to <strong>Europe/London</strong>.</li>
+        <li>Shifts are 12 hours (07:00–19:00 / 19:00–07:00).</li>
+        <li>Your calendar’s “week starts on” setting does not affect correctness.</li>
+      </ul>
+    </div>
+  </main>
+
+  <!-- Script -->
+  <script src="rota.js"></script>
+</body>
+</html>

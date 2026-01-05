@@ -1,0 +1,116 @@
+/* Base reset */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f4f6f8;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  color: #222;
+}
+
+/* Layout */
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+/* Typography */
+h1 {
+  margin-bottom: 0.5rem;
+}
+
+p {
+  line-height: 1.6;
+}
+
+ol {
+  padding-left: 1.2rem;
+}
+
+label {
+  display: block;
+  margin-top: 1.5rem;
+  font-weight: 600;
+}
+
+/* Inputs */
+input[type="date"] {
+  margin-top: 0.5rem;
+  padding: 0.5rem;
+  font-size: 1rem;
+}
+
+/* Button */
+button {
+  margin-top: 2rem;
+  padding: 0.75rem 2rem;
+  font-size: 1rem;
+  background: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+/* Info box */
+.note {
+  margin-top: 2rem;
+  padding: 1rem;
+  background: #ffffff;
+  border-left: 4px solid #007bff;
+  font-size: 0.95rem;
+}
+
+.note ul {
+  margin: 0.5rem 0 0;
+  padding-left: 1.2rem;
+}
+.preview {
+  margin-top: 1.5rem;
+  background: #fff;
+  border-radius: 0.5rem;
+  padding: 1rem;
+  font-size: 0.95rem;
+}
+
+.week {
+  border-top: 1px solid #ddd;
+  padding: 0.75rem 0;
+}
+
+.week:first-child {
+  border-top: none;
+}
+
+.week h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1rem;
+}
+
+.shift {
+  display: grid;
+  grid-template-columns: 180px 1fr 140px;
+  gap: 0.5rem;
+  margin-left: 1rem;
+  padding: 0.15rem 0;
+  font-family: monospace;
+}
+
+.shift span {
+  white-space: nowrap;
+}
+.preview {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+
+.muted {
+  color: #666;
+}
